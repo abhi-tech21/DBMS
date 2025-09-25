@@ -1,3 +1,7 @@
+-- Message from VVCE branch
+SELECT * FROM StudentDetails;
+
+
 0} Basic Commands :
   1} To create Table => create table table_name(col1 datatype(size) , col2 Integer , col3 varchar(20), .....);
   2} To create Table => create table new(co11 datatype(size),co12 Integer, co13 char(20),....)
