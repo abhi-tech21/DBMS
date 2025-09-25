@@ -16,6 +16,9 @@
        Enter value for address: thriller bark
        / : forward slash repeat the same insert details;
 
+-- Updated Line
+SELECT * FROM StudentDetails;
+
 
 0.1} Key Words:
   1}SELECT - extracts data from a database
